@@ -9,7 +9,7 @@
     "theme": "bfa",
     "file": "data/bfa-s3.json"
   },
-  "generated_at": "2026-11-28T14:38:01.198Z",
+  "generated_at": "2026-11-28T23:01:03.890Z",
   "summary": {
     "total_score": 640.7,
     "average_score": 320.3,
@@ -36,8 +36,8 @@
       "ilvl": 249,
       "color": "#5ec481",
       "avatar": "https://render.worldofwarcraft.com/eu/character/silvermoon/183/209840311-avatar.jpg?alt=/wow/static/images/2d/avatar/91-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
-      "url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
+      "profile_url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
+      "url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -90,7 +90,7 @@
           "upgrades": 1,
           "completed_at": "2019-08-04T23:57:18.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
         },
         {
           "dungeon": "The Underrot",
@@ -100,7 +100,7 @@
           "upgrades": 0,
           "completed_at": "2019-08-20T17:54:44.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
         },
         {
           "dungeon": "Tol Dagor",
@@ -110,7 +110,7 @@
           "upgrades": 0,
           "completed_at": "2019-08-13T21:13:50.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
         },
         {
           "dungeon": "Kings' Rest",
@@ -120,7 +120,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-20T03:12:17.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
         },
         {
           "dungeon": "Freehold",
@@ -130,7 +130,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-15T02:42:23.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/393771-9-freehold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/393771-9-freehold"
         },
         {
           "dungeon": "Waycrest Manor",
@@ -140,7 +140,7 @@
           "upgrades": 2,
           "completed_at": "2019-07-21T20:20:46.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
         },
         {
           "dungeon": "Siege of Boralus",
@@ -150,7 +150,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-14T15:51:13.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
         }
       ],
       "alternate_runs": [],
@@ -163,7 +163,7 @@
           "upgrades": 1,
           "completed_at": "2019-08-04T23:57:18.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
         },
         {
           "dungeon": "The Underrot",
@@ -173,7 +173,7 @@
           "upgrades": 0,
           "completed_at": "2019-08-20T17:54:44.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
         },
         {
           "dungeon": "Tol Dagor",
@@ -183,7 +183,7 @@
           "upgrades": 0,
           "completed_at": "2019-08-13T21:13:50.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
         },
         {
           "dungeon": "Kings' Rest",
@@ -193,7 +193,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-20T03:12:17.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
         },
         {
           "dungeon": "Freehold",
@@ -203,7 +203,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-15T02:42:23.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/393771-9-freehold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/393771-9-freehold"
         },
         {
           "dungeon": "Waycrest Manor",
@@ -213,7 +213,7 @@
           "upgrades": 2,
           "completed_at": "2019-07-21T20:20:46.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
         },
         {
           "dungeon": "Siege of Boralus",
@@ -223,7 +223,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-14T15:51:13.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
         }
       ],
       "mythic_plus_alternate_runs": []
@@ -241,8 +241,8 @@
       "ilvl": 188,
       "color": "#ffffff",
       "avatar": "https://render.worldofwarcraft.com/eu/character/stormrage/145/138253713-avatar.jpg?alt=/wow/static/images/2d/avatar/2-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/stormrage/Lifekiller",
-      "url": "https://raider.io/characters/eu/stormrage/Lifekiller",
+      "profile_url": "https://raiderio.com/characters/eu/stormrage/Lifekiller",
+      "url": "https://raiderio.com/characters/eu/stormrage/Lifekiller",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -295,7 +295,7 @@
           "upgrades": 1,
           "completed_at": "2019-07-15T13:14:42.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
         },
         {
           "dungeon": "Kings' Rest",
@@ -305,7 +305,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-15T01:48:59.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
         },
         {
           "dungeon": "Atal'Dazar",
@@ -315,7 +315,7 @@
           "upgrades": 3,
           "completed_at": "2019-07-15T00:55:04.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
         }
       ],
       "alternate_runs": [],
@@ -328,7 +328,7 @@
           "upgrades": 1,
           "completed_at": "2019-07-15T13:14:42.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
         },
         {
           "dungeon": "Kings' Rest",
@@ -338,7 +338,7 @@
           "upgrades": 0,
           "completed_at": "2019-07-15T01:48:59.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
         },
         {
           "dungeon": "Atal'Dazar",
@@ -348,7 +348,7 @@
           "upgrades": 3,
           "completed_at": "2019-07-15T00:55:04.000Z",
           "character": "Lifekiller",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
         }
       ],
       "mythic_plus_alternate_runs": []
@@ -365,7 +365,7 @@
           "score": 292.5,
           "upgrades": 1,
           "completed_at": "2019-08-04T23:57:18.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
         },
         {
           "character": "Lifekiller",
@@ -373,7 +373,7 @@
           "score": 170,
           "upgrades": 3,
           "completed_at": "2019-07-15T00:55:04.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
         }
       ]
     },
@@ -387,7 +387,7 @@
           "score": 262.3,
           "upgrades": 0,
           "completed_at": "2019-07-15T02:42:23.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/393771-9-freehold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/393771-9-freehold"
         }
       ]
     },
@@ -401,7 +401,7 @@
           "score": 290.2,
           "upgrades": 0,
           "completed_at": "2019-07-20T03:12:17.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
         },
         {
           "character": "Lifekiller",
@@ -409,7 +409,7 @@
           "score": 194.3,
           "upgrades": 0,
           "completed_at": "2019-07-15T01:48:59.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
         }
       ]
     },
@@ -423,7 +423,7 @@
           "score": 252.4,
           "upgrades": 0,
           "completed_at": "2019-07-14T15:51:13.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
         }
       ]
     },
@@ -437,7 +437,7 @@
           "score": 303.3,
           "upgrades": 0,
           "completed_at": "2019-08-13T21:13:50.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
         }
       ]
     },
@@ -451,7 +451,7 @@
           "score": 304.8,
           "upgrades": 0,
           "completed_at": "2019-08-20T17:54:44.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
         },
         {
           "character": "Lifekiller",
@@ -459,7 +459,7 @@
           "score": 189.8,
           "upgrades": 1,
           "completed_at": "2019-07-15T13:14:42.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
         }
       ]
     },
@@ -473,7 +473,7 @@
           "score": 241.8,
           "upgrades": 2,
           "completed_at": "2019-07-21T20:20:46.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
         }
       ]
     }
@@ -487,7 +487,7 @@
       "upgrades": 0,
       "completed_at": "2019-08-20T17:54:44.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/4012750-10-the-underrot"
     },
     {
       "dungeon": "Tol Dagor",
@@ -497,7 +497,7 @@
       "upgrades": 0,
       "completed_at": "2019-08-13T21:13:50.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/3386708-10-tol-dagor"
     },
     {
       "dungeon": "Kings' Rest",
@@ -507,7 +507,7 @@
       "upgrades": 0,
       "completed_at": "2019-07-20T03:12:17.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/862618-10-kings-rest"
     },
     {
       "dungeon": "Atal'Dazar",
@@ -517,7 +517,7 @@
       "upgrades": 1,
       "completed_at": "2019-08-04T23:57:18.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/2493374-9-ataldazar"
     },
     {
       "dungeon": "Freehold",
@@ -527,7 +527,7 @@
       "upgrades": 0,
       "completed_at": "2019-07-15T02:42:23.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/393771-9-freehold"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/393771-9-freehold"
     },
     {
       "dungeon": "Siege of Boralus",
@@ -537,7 +537,7 @@
       "upgrades": 0,
       "completed_at": "2019-07-14T15:51:13.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/346410-8-siege-of-boralus"
     },
     {
       "dungeon": "Waycrest Manor",
@@ -547,7 +547,7 @@
       "upgrades": 2,
       "completed_at": "2019-07-21T20:20:46.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/1063308-6-waycrest-manor"
     },
     {
       "dungeon": "Kings' Rest",
@@ -557,7 +557,7 @@
       "upgrades": 0,
       "completed_at": "2019-07-15T01:48:59.000Z",
       "character": "Lifekiller",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/391269-5-kings-rest"
     },
     {
       "dungeon": "The Underrot",
@@ -567,7 +567,7 @@
       "upgrades": 1,
       "completed_at": "2019-07-15T13:14:42.000Z",
       "character": "Lifekiller",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/417595-4-the-underrot"
     },
     {
       "dungeon": "Atal'Dazar",
@@ -577,7 +577,7 @@
       "upgrades": 3,
       "completed_at": "2019-07-15T00:55:04.000Z",
       "character": "Lifekiller",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/388414-2-ataldazar"
     }
   ]
 }

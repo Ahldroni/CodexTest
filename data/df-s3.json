@@ -9,7 +9,7 @@
     "theme": "dragonflight",
     "file": "data/df-s3.json"
   },
-  "generated_at": "2026-11-28T14:38:01.198Z",
+  "generated_at": "2026-11-28T23:01:03.890Z",
   "summary": {
     "total_score": 714.6,
     "average_score": 357.3,
@@ -36,8 +36,8 @@
       "ilvl": 249,
       "color": "#b0ff97",
       "avatar": "https://render.worldofwarcraft.com/eu/character/silvermoon/183/209840311-avatar.jpg?alt=/wow/static/images/2d/avatar/91-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
-      "url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
+      "profile_url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
+      "url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -90,7 +90,7 @@
           "upgrades": 2,
           "completed_at": "2024-01-07T22:08:33.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
         },
         {
           "dungeon": "Darkheart Thicket",
@@ -100,7 +100,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T21:37:55.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
         },
         {
           "dungeon": "DOTI: Galakrond's Fall",
@@ -110,7 +110,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-23T15:19:08.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
         },
         {
           "dungeon": "Atal'Dazar",
@@ -120,7 +120,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-29T13:28:47.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
         },
         {
           "dungeon": "Black Rook Hold",
@@ -130,7 +130,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T21:14:28.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
         },
         {
           "dungeon": "The Everbloom",
@@ -140,7 +140,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T20:47:34.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
         }
       ],
       "alternate_runs": [
@@ -152,7 +152,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-25T15:04:30.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
         }
       ],
       "mythic_plus_best_runs": [
@@ -164,7 +164,7 @@
           "upgrades": 2,
           "completed_at": "2024-01-07T22:08:33.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
         },
         {
           "dungeon": "Darkheart Thicket",
@@ -174,7 +174,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T21:37:55.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
         },
         {
           "dungeon": "DOTI: Galakrond's Fall",
@@ -184,7 +184,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-23T15:19:08.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
         },
         {
           "dungeon": "Atal'Dazar",
@@ -194,7 +194,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-29T13:28:47.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
         },
         {
           "dungeon": "Black Rook Hold",
@@ -204,7 +204,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T21:14:28.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
         },
         {
           "dungeon": "The Everbloom",
@@ -214,7 +214,7 @@
           "upgrades": 3,
           "completed_at": "2024-01-07T20:47:34.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
         }
       ],
       "mythic_plus_alternate_runs": [
@@ -226,7 +226,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-25T15:04:30.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
         }
       ]
     },
@@ -243,8 +243,8 @@
       "ilvl": 276,
       "color": "#ffffff",
       "avatar": "https://render.worldofwarcraft.com/eu/character/silvermoon/15/217155343-avatar.jpg?alt=/wow/static/images/2d/avatar/6-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/silvermoon/Warlockzz",
-      "url": "https://raider.io/characters/eu/silvermoon/Warlockzz",
+      "profile_url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
+      "url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -297,7 +297,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-27T22:23:10.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
         }
       ],
       "alternate_runs": [],
@@ -310,7 +310,7 @@
           "upgrades": 3,
           "completed_at": "2024-03-27T22:23:10.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
         }
       ],
       "mythic_plus_alternate_runs": []
@@ -327,7 +327,7 @@
           "score": 230,
           "upgrades": 3,
           "completed_at": "2024-03-29T13:28:47.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
         }
       ]
     },
@@ -341,7 +341,7 @@
           "score": 230,
           "upgrades": 3,
           "completed_at": "2024-01-07T21:14:28.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
         }
       ]
     },
@@ -355,7 +355,7 @@
           "score": 290,
           "upgrades": 3,
           "completed_at": "2024-01-07T21:37:55.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
         }
       ]
     },
@@ -369,7 +369,7 @@
           "score": 170,
           "upgrades": 3,
           "completed_at": "2024-01-07T20:47:34.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
         },
         {
           "character": "Warlockzz",
@@ -377,7 +377,7 @@
           "score": 170,
           "upgrades": 3,
           "completed_at": "2024-03-27T22:23:10.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
         }
       ]
     },
@@ -391,7 +391,7 @@
           "score": 230,
           "upgrades": 3,
           "completed_at": "2024-03-23T15:19:08.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
         }
       ]
     },
@@ -405,7 +405,7 @@
           "score": 348.2,
           "upgrades": 2,
           "completed_at": "2024-01-07T22:08:33.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
         }
       ]
     }
@@ -419,7 +419,7 @@
       "upgrades": 2,
       "completed_at": "2024-01-07T22:08:33.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18069294-11-waycrest-manor"
     },
     {
       "dungeon": "Darkheart Thicket",
@@ -429,7 +429,7 @@
       "upgrades": 3,
       "completed_at": "2024-01-07T21:37:55.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18057643-8-darkheart-thicket"
     },
     {
       "dungeon": "DOTI: Galakrond's Fall",
@@ -439,7 +439,7 @@
       "upgrades": 3,
       "completed_at": "2024-03-23T15:19:08.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31342354-5-doti-galakronds-fall"
     },
     {
       "dungeon": "Atal'Dazar",
@@ -449,7 +449,7 @@
       "upgrades": 3,
       "completed_at": "2024-03-29T13:28:47.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/32085983-5-ataldazar"
     },
     {
       "dungeon": "Black Rook Hold",
@@ -459,7 +459,7 @@
       "upgrades": 3,
       "completed_at": "2024-01-07T21:14:28.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18050944-5-black-rook-hold"
     },
     {
       "dungeon": "Darkheart Thicket",
@@ -469,7 +469,7 @@
       "upgrades": 3,
       "completed_at": "2024-03-25T15:04:30.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31609676-5-darkheart-thicket"
     },
     {
       "dungeon": "The Everbloom",
@@ -479,7 +479,7 @@
       "upgrades": 3,
       "completed_at": "2024-01-07T20:47:34.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/18043219-2-everbloom"
     },
     {
       "dungeon": "The Everbloom",
@@ -489,7 +489,7 @@
       "upgrades": 3,
       "completed_at": "2024-03-27T22:23:10.000Z",
       "character": "Warlockzz",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/31902565-2-everbloom"
     }
   ]
 }

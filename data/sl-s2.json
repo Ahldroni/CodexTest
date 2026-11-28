@@ -9,7 +9,7 @@
     "theme": "shadowlands",
     "file": "data/sl-s2.json"
   },
-  "generated_at": "2026-11-28T14:38:01.198Z",
+  "generated_at": "2026-11-28T23:01:03.890Z",
   "summary": {
     "total_score": 1162.2,
     "average_score": 1162.2,
@@ -36,8 +36,8 @@
       "ilvl": 249,
       "color": "#5fbd8a",
       "avatar": "https://render.worldofwarcraft.com/eu/character/silvermoon/183/209840311-avatar.jpg?alt=/wow/static/images/2d/avatar/91-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
-      "url": "https://raider.io/characters/eu/silvermoon/Ahldroni",
+      "profile_url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
+      "url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -90,7 +90,7 @@
           "upgrades": 3,
           "completed_at": "2021-11-30T20:12:54.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
         },
         {
           "dungeon": "Mists of Tirna Scithe",
@@ -100,7 +100,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-06T11:38:53.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
         },
         {
           "dungeon": "De Other Side",
@@ -110,7 +110,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-14T14:59:32.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
         },
         {
           "dungeon": "Plaguefall",
@@ -120,7 +120,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-01T21:46:14.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
         },
         {
           "dungeon": "Halls of Atonement",
@@ -130,7 +130,7 @@
           "upgrades": 1,
           "completed_at": "2021-11-26T13:31:49.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
         },
         {
           "dungeon": "Spires of Ascension",
@@ -140,7 +140,7 @@
           "upgrades": 2,
           "completed_at": "2021-11-19T13:16:26.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
         }
       ],
       "alternate_runs": [
@@ -152,7 +152,7 @@
           "upgrades": 1,
           "completed_at": "2021-11-19T20:56:38.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
         },
         {
           "dungeon": "Mists of Tirna Scithe",
@@ -162,7 +162,7 @@
           "upgrades": 2,
           "completed_at": "2021-07-08T22:48:14.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
         },
         {
           "dungeon": "Spires of Ascension",
@@ -172,7 +172,7 @@
           "upgrades": 3,
           "completed_at": "2021-11-25T17:04:42.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
         }
       ],
       "mythic_plus_best_runs": [
@@ -184,7 +184,7 @@
           "upgrades": 3,
           "completed_at": "2021-11-30T20:12:54.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
         },
         {
           "dungeon": "Mists of Tirna Scithe",
@@ -194,7 +194,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-06T11:38:53.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
         },
         {
           "dungeon": "De Other Side",
@@ -204,7 +204,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-14T14:59:32.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
         },
         {
           "dungeon": "Plaguefall",
@@ -214,7 +214,7 @@
           "upgrades": 1,
           "completed_at": "2021-12-01T21:46:14.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
         },
         {
           "dungeon": "Halls of Atonement",
@@ -224,7 +224,7 @@
           "upgrades": 1,
           "completed_at": "2021-11-26T13:31:49.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
         },
         {
           "dungeon": "Spires of Ascension",
@@ -234,7 +234,7 @@
           "upgrades": 2,
           "completed_at": "2021-11-19T13:16:26.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
         }
       ],
       "mythic_plus_alternate_runs": [
@@ -246,7 +246,7 @@
           "upgrades": 1,
           "completed_at": "2021-11-19T20:56:38.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
         },
         {
           "dungeon": "Mists of Tirna Scithe",
@@ -256,7 +256,7 @@
           "upgrades": 2,
           "completed_at": "2021-07-08T22:48:14.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
         },
         {
           "dungeon": "Spires of Ascension",
@@ -266,7 +266,7 @@
           "upgrades": 3,
           "completed_at": "2021-11-25T17:04:42.000Z",
           "character": "Ahldroni",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
         }
       ]
     }
@@ -282,7 +282,7 @@
           "score": 414.4,
           "upgrades": 1,
           "completed_at": "2021-12-14T14:59:32.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
         }
       ]
     },
@@ -296,7 +296,7 @@
           "score": 342.4,
           "upgrades": 1,
           "completed_at": "2021-11-26T13:31:49.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
         }
       ]
     },
@@ -310,7 +310,7 @@
           "score": 427.8,
           "upgrades": 1,
           "completed_at": "2021-12-06T11:38:53.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
         }
       ]
     },
@@ -324,7 +324,7 @@
           "score": 412.4,
           "upgrades": 1,
           "completed_at": "2021-12-01T21:46:14.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
         }
       ]
     },
@@ -338,7 +338,7 @@
           "score": 440,
           "upgrades": 3,
           "completed_at": "2021-11-30T20:12:54.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
         }
       ]
     },
@@ -352,7 +352,7 @@
           "score": 271.6,
           "upgrades": 2,
           "completed_at": "2021-11-19T13:16:26.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
         }
       ]
     }
@@ -366,7 +366,7 @@
       "upgrades": 3,
       "completed_at": "2021-11-30T20:12:54.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14404097-16-sanguine-depths"
     },
     {
       "dungeon": "Mists of Tirna Scithe",
@@ -376,7 +376,7 @@
       "upgrades": 1,
       "completed_at": "2021-12-06T11:38:53.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14765281-16-mists-of-tirna-scithe"
     },
     {
       "dungeon": "De Other Side",
@@ -386,7 +386,7 @@
       "upgrades": 1,
       "completed_at": "2021-12-14T14:59:32.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/15292535-15-de-other-side"
     },
     {
       "dungeon": "Plaguefall",
@@ -396,7 +396,7 @@
       "upgrades": 1,
       "completed_at": "2021-12-01T21:46:14.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14476299-15-plaguefall"
     },
     {
       "dungeon": "Halls of Atonement",
@@ -406,7 +406,7 @@
       "upgrades": 1,
       "completed_at": "2021-11-26T13:31:49.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/14033908-11-halls-of-atonement"
     },
     {
       "dungeon": "De Other Side",
@@ -416,7 +416,7 @@
       "upgrades": 1,
       "completed_at": "2021-11-19T20:56:38.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13546400-11-de-other-side"
     },
     {
       "dungeon": "Spires of Ascension",
@@ -426,7 +426,7 @@
       "upgrades": 2,
       "completed_at": "2021-11-19T13:16:26.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13523158-7-spires-of-ascension"
     },
     {
       "dungeon": "Mists of Tirna Scithe",
@@ -436,7 +436,7 @@
       "upgrades": 2,
       "completed_at": "2021-07-08T22:48:14.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/229778-4-mists-of-tirna-scithe"
     },
     {
       "dungeon": "Spires of Ascension",
@@ -446,7 +446,7 @@
       "upgrades": 3,
       "completed_at": "2021-11-25T17:04:42.000Z",
       "character": "Ahldroni",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/13975438-2-spires-of-ascension"
     }
   ]
 }

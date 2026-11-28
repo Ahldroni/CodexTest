@@ -9,7 +9,7 @@
     "theme": "shadowlands",
     "file": "data/sl-s4.json"
   },
-  "generated_at": "2026-11-28T14:38:01.198Z",
+  "generated_at": "2026-11-28T23:01:03.890Z",
   "summary": {
     "total_score": 505.3,
     "average_score": 505.3,
@@ -36,8 +36,8 @@
       "ilvl": 276,
       "color": "#80ff64",
       "avatar": "https://render.worldofwarcraft.com/eu/character/silvermoon/15/217155343-avatar.jpg?alt=/wow/static/images/2d/avatar/6-0.jpg",
-      "profile_url": "https://raider.io/characters/eu/silvermoon/Warlockzz",
-      "url": "https://raider.io/characters/eu/silvermoon/Warlockzz",
+      "profile_url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
+      "url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "raid_progression": {
         "the-unbinding-of-kithix": {
           "summary": "",
@@ -90,7 +90,7 @@
           "upgrades": 1,
           "completed_at": "2022-08-03T14:16:37.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
         },
         {
           "dungeon": "Mechagon Workshop",
@@ -100,7 +100,7 @@
           "upgrades": 1,
           "completed_at": "2022-08-04T12:56:44.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
         },
         {
           "dungeon": "Tazavesh: So'leah's Gambit",
@@ -110,7 +110,7 @@
           "upgrades": 2,
           "completed_at": "2022-08-03T13:31:28.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
         }
       ],
       "alternate_runs": [],
@@ -123,7 +123,7 @@
           "upgrades": 1,
           "completed_at": "2022-08-03T14:16:37.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
         },
         {
           "dungeon": "Mechagon Workshop",
@@ -133,7 +133,7 @@
           "upgrades": 1,
           "completed_at": "2022-08-04T12:56:44.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
         },
         {
           "dungeon": "Tazavesh: So'leah's Gambit",
@@ -143,7 +143,7 @@
           "upgrades": 2,
           "completed_at": "2022-08-03T13:31:28.000Z",
           "character": "Warlockzz",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
         }
       ],
       "mythic_plus_alternate_runs": []
@@ -160,7 +160,7 @@
           "score": 271.2,
           "upgrades": 2,
           "completed_at": "2022-08-03T13:31:28.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
         }
       ]
     },
@@ -174,7 +174,7 @@
           "score": 413.1,
           "upgrades": 1,
           "completed_at": "2022-08-04T12:56:44.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
         }
       ]
     },
@@ -188,7 +188,7 @@
           "score": 431.4,
           "upgrades": 1,
           "completed_at": "2022-08-03T14:16:37.000Z",
-          "url": "https://raider.io/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
+          "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
         }
       ]
     }
@@ -202,7 +202,7 @@
       "upgrades": 1,
       "completed_at": "2022-08-03T14:16:37.000Z",
       "character": "Warlockzz",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/95000-16-operation-mechagon-junkyard"
     },
     {
       "dungeon": "Mechagon Workshop",
@@ -212,7 +212,7 @@
       "upgrades": 1,
       "completed_at": "2022-08-04T12:56:44.000Z",
       "character": "Warlockzz",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/279445-15-operation-mechagon-workshop"
     },
     {
       "dungeon": "Tazavesh: So'leah's Gambit",
@@ -222,7 +222,7 @@
       "upgrades": 2,
       "completed_at": "2022-08-03T13:31:28.000Z",
       "character": "Warlockzz",
-      "url": "https://raider.io/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
+      "url": "https://raiderio.com/mythic-plus-runs/season-mn-2/89740-7-tazavesh-soleahs-gambit"
     }
   ]
 }
