@@ -9,7 +9,7 @@
     "theme": "dragonflight",
     "file": "data/df-s1.json"
   },
-  "generated_at": "2026-12-10T11:45:58.786Z",
+  "generated_at": "2026-12-11T04:52:51.010Z",
   "summary": {
     "total_score": 3320.8,
     "average_score": 1106.9,
@@ -39,6 +39,14 @@
       "profile_url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "raid_progression": {
+        "the-worldcore": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 8,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-unbinding-of-kithix": {
           "summary": "",
           "expansion_id": 11,
@@ -426,6 +434,14 @@
       "profile_url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "raid_progression": {
+        "the-worldcore": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 8,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-unbinding-of-kithix": {
           "summary": "",
           "expansion_id": 11,
@@ -673,6 +689,14 @@
       "profile_url": "https://raiderio.com/characters/eu/stormscale/Ahldrak",
       "url": "https://raiderio.com/characters/eu/stormscale/Ahldrak",
       "raid_progression": {
+        "the-worldcore": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 8,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-unbinding-of-kithix": {
           "summary": "",
           "expansion_id": 11,
