@@ -9,7 +9,7 @@
     "theme": "bfa",
     "file": "data/bfa-s4.json"
   },
-  "generated_at": "2026-12-16T08:11:43.058Z",
+  "generated_at": "2026-12-16T20:29:09.335Z",
   "summary": {
     "total_score": 3467.9,
     "average_score": 867,
@@ -39,6 +39,14 @@
       "profile_url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "url": "https://raiderio.com/characters/eu/silvermoon/Warlockzz",
       "raid_progression": {
+        "the-gearhold": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 1,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-worldcore": {
           "summary": "",
           "expansion_id": 11,
@@ -312,6 +320,14 @@
       "profile_url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "url": "https://raiderio.com/characters/eu/silvermoon/Ahldroni",
       "raid_progression": {
+        "the-gearhold": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 1,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-worldcore": {
           "summary": "",
           "expansion_id": 11,
@@ -585,6 +601,14 @@
       "profile_url": "https://raiderio.com/characters/eu/stormrage/Lifekiller",
       "url": "https://raiderio.com/characters/eu/stormrage/Lifekiller",
       "raid_progression": {
+        "the-gearhold": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 1,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-worldcore": {
           "summary": "",
           "expansion_id": 11,
@@ -838,6 +862,14 @@
       "profile_url": "https://raiderio.com/characters/eu/stormscale/Kexa",
       "url": "https://raiderio.com/characters/eu/stormscale/Kexa",
       "raid_progression": {
+        "the-gearhold": {
+          "summary": "",
+          "expansion_id": 11,
+          "total_bosses": 1,
+          "normal_bosses_killed": 0,
+          "heroic_bosses_killed": 0,
+          "mythic_bosses_killed": 0
+        },
         "the-worldcore": {
           "summary": "",
           "expansion_id": 11,
